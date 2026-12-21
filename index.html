@@ -1,1 +1,68 @@
-<!doctype html><meta charset="utf-8"><meta http-equiv="refresh" content="0; url=privacy/"><title>CrimeGhost</title><a href="privacy/">CrimeGhost privacy policy</a>
+<title>CrimeGhost: Detective Mystery</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="CrimeGhost: Detective Mystery, a detective game played on a stranger's phone or laptop. Support, privacy policy and data deletion.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@800&family=Inter:wght@400;600&family=JetBrains+Mono:wght@500&display=swap">
+<style>
+/* Layout: one readable column, like a case file. Brand header, then numbered-free sections with mono labels. */
+:root {
+  --bg: #F6F7F5; --surface: #FFFFFF; --fg: #15171B; --muted: #5C626B; --rule: #DDE1E4;
+  --accent: #1E9E6A; --accent-ink: #0B5C3C; --note: #E9F6EF;
+  --display: "Big Shoulders Display", "Arial Narrow", Impact, sans-serif;
+  --body: "Inter", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  --mono: "JetBrains Mono", ui-monospace, "SFMono-Regular", Consolas, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #050608; --surface: #0D0F12; --fg: #EDEEF1; --muted: #9AA0AA; --rule: #23262C;
+  --accent: #3DDC97; --accent-ink: #3DDC97; --note: #0F2119; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #050608; --surface: #0D0F12; --fg: #EDEEF1; --muted: #9AA0AA; --rule: #23262C;
+  --accent: #3DDC97; --accent-ink: #3DDC97; --note: #0F2119; color-scheme: dark }
+
+body { background: var(--bg); color: var(--fg); font: 400 1rem/1.65 var(--body);
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); padding-block: 0; }
+.wrap { max-width: 42rem; margin: 0 auto; padding-block: 3.5rem 4rem; display: grid; gap: 2.5rem; }
+header { display: grid; gap: .9rem; }
+.brand { font: 500 .78rem var(--mono); letter-spacing: .3em; color: var(--muted); display: flex; align-items: center; gap: .7rem; }
+.brand i { width: .55rem; height: .55rem; border-radius: 50%; background: var(--accent); box-shadow: 0 0 12px var(--accent); }
+h1 { font: 800 clamp(2.6rem, 9vw, 4rem)/.92 var(--display); text-transform: uppercase; letter-spacing: .01em; margin: 0; text-wrap: balance; }
+.meta { font: 500 .8rem var(--mono); color: var(--muted); margin: 0; }
+.tldr { background: var(--note); border-radius: 14px; padding: 1.25rem 1.4rem; display: grid; gap: .5rem; }
+.tldr b { font: 500 .75rem var(--mono); letter-spacing: .2em; color: var(--accent-ink); text-transform: uppercase; }
+.tldr p { margin: 0; font-size: 1.05rem; }
+section { display: grid; gap: .6rem; border-top: 1px solid var(--rule); padding-top: 1.6rem; }
+h2 { font: 600 1.15rem/1.3 var(--body); margin: 0; text-wrap: balance; }
+p, ul { margin: 0; }
+ul { padding-left: 1.2rem; display: grid; gap: .35rem; }
+.muted { color: var(--muted); }
+code { font: 500 .88em var(--mono); }
+a { color: var(--accent-ink); text-underline-offset: 3px; }
+a:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; border-radius: 3px; }
+.contact { font: 500 1rem var(--mono); user-select: all; }
+footer { font: 500 .75rem var(--mono); color: var(--muted); letter-spacing: .05em; }
+</style>
+
+<div class="wrap">
+  <header>
+    <div class="brand"><i></i>CRIMEGHOST</div>
+    <h1>CrimeGhost: Detective Mystery</h1>
+    <p class="meta">A detective game played on a stranger&#8217;s phone or laptop.</p>
+  </header>
+
+  <section>
+    <h2>Support</h2>
+    <p>A question, a bug, a purchase that didn&#8217;t arrive, or a case you&#8217;re stuck on: email us and we&#8217;ll answer.</p>
+    <p>Support: <a class="contact" href="mailto:crimeghost@velfield.com">crimeghost@velfield.com</a></p>
+  </section>
+
+  <section>
+    <h2>Privacy</h2>
+    <ul>
+      <li><a href="privacy/">Privacy policy</a></li>
+      <li><a href="delete/">Delete your data</a></li>
+    </ul>
+  </section>
+
+  <footer>&#169; 2026 Velfield LLC &#183; CrimeGhost is operated by Velfield LLC, a New Mexico limited liability company &#183; Made by <a href="https://velfield.com/">Velfield</a></footer>
+</div>
